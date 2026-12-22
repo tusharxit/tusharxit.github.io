@@ -2881,67 +2881,68 @@ button {
   }
 }
 
-
 /* ==========================================================================
-   Silver & Obsidian Black Liquid Glass Finish Layer
+   Grey, Black & Blue Liquid Glass Finish Layer
    Professional Typography (Plus Jakarta Sans + Inter + JetBrains Mono)
    ========================================================================== */
 
 :root {
-  --bg: #050608;
-  --bg-elev: #0c0e12;
-  --bg-card: linear-gradient(145deg, rgba(255, 255, 255, 0.078) 0%, rgba(255, 255, 255, 0.025) 55%, rgba(148, 163, 184, 0.048) 100%);
-  --bg-card-solid: #0f1116;
-  --bg-soft: rgba(255, 255, 255, 0.055);
+  --bg: #06080d;
+  --bg-elev: #0e121a;
+  --bg-card: linear-gradient(145deg, rgba(148, 163, 184, 0.085) 0%, rgba(15, 23, 42, 0.56) 55%, rgba(37, 99, 235, 0.06) 100%);
+  --bg-card-solid: #0f131c;
+  --bg-soft: rgba(148, 163, 184, 0.08);
   --text: #f8fafc;
   --text-bright: #e2e8f0;
-  --text-muted: #a1a1aa;
-  --text-subtle: #71717a;
-  --border: rgba(255, 255, 255, 0.13);
-  --border-strong: rgba(226, 232, 240, 0.3);
-  --accent: #e2e8f0;
-  --accent-primary: #94a3b8;
-  --accent-strong: #ffffff;
-  --accent-soft: rgba(226, 232, 240, 0.1);
-  --silver-grad: linear-gradient(135deg, #ffffff 0%, #cbd5e1 42%, #71717a 76%, #f4f4f5 100%);
-  --silver-btn-grad: linear-gradient(135deg, #ffffff 0%, #e4e4e7 52%, #a1a1aa 100%);
-  --header-bg: rgba(7, 8, 11, 0.66);
-  --glass-bg: linear-gradient(140deg, rgba(255, 255, 255, 0.098) 0%, rgba(255, 255, 255, 0.03) 55%, rgba(148, 163, 184, 0.055) 100%);
-  --shadow-lg: 0 32px 80px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.18);
-  --shadow-sm: 0 14px 36px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  --text-muted: #9ca3af;
+  --text-subtle: #6b7280;
+  --border: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(96, 165, 250, 0.42);
+  --accent: #60a5fa;
+  --accent-primary: #3b82f6;
+  --accent-strong: #2563eb;
+  --accent-soft: rgba(59, 130, 246, 0.14);
+  --blue-grad: linear-gradient(135deg, #93c5fd 0%, #3b82f6 52%, #1d4ed8 100%);
+  --blue-btn-grad: linear-gradient(135deg, #3b82f6 0%, #2563eb 55%, #1d4ed8 100%);
+  --grey-blue-text: linear-gradient(135deg, #f8fafc 0%, #cbd5e1 48%, #60a5fa 100%);
+  --header-bg: rgba(8, 11, 17, 0.72);
+  --glass-bg: linear-gradient(140deg, rgba(148, 163, 184, 0.1) 0%, rgba(15, 23, 42, 0.62) 55%, rgba(59, 130, 246, 0.08) 100%);
+  --shadow-lg: 0 32px 80px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(203, 213, 225, 0.16);
+  --shadow-sm: 0 14px 36px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(203, 213, 225, 0.13);
 }
 
 [data-theme="light"] {
-  --bg: #eef0f4;
+  --bg: #eef2f6;
   --bg-elev: #ffffff;
-  --bg-card: linear-gradient(145deg, rgba(255, 255, 255, 0.88) 0%, rgba(241, 245, 249, 0.72) 100%);
+  --bg-card: linear-gradient(145deg, rgba(255, 255, 255, 0.9) 0%, rgba(226, 232, 240, 0.65) 100%);
   --bg-card-solid: #ffffff;
-  --bg-soft: rgba(15, 23, 42, 0.045);
-  --text: #090a0d;
-  --text-bright: #18181b;
+  --bg-soft: rgba(15, 23, 42, 0.05);
+  --text: #0b0f17;
+  --text-bright: #1e293b;
   --text-muted: #475569;
   --text-subtle: #64748b;
   --border: rgba(15, 23, 42, 0.12);
-  --border-strong: rgba(15, 23, 42, 0.24);
-  --accent: #18181b;
-  --accent-primary: #3f3f46;
-  --accent-strong: #09090b;
-  --accent-soft: rgba(24, 24, 27, 0.07);
-  --silver-grad: linear-gradient(135deg, #09090b 0%, #3f3f46 50%, #71717a 100%);
-  --silver-btn-grad: linear-gradient(135deg, #18181b 0%, #3f3f46 100%);
-  --header-bg: rgba(244, 246, 249, 0.76);
-  --glass-bg: linear-gradient(140deg, rgba(255, 255, 255, 0.92), rgba(226, 232, 240, 0.72));
+  --border-strong: rgba(37, 99, 235, 0.36);
+  --accent: #2563eb;
+  --accent-primary: #1d4ed8;
+  --accent-strong: #1e40af;
+  --accent-soft: rgba(37, 99, 235, 0.1);
+  --blue-grad: linear-gradient(135deg, #2563eb 0%, #1d4ed8 55%, #0f172a 100%);
+  --blue-btn-grad: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  --grey-blue-text: linear-gradient(135deg, #0b0f17 0%, #334155 48%, #2563eb 100%);
+  --header-bg: rgba(241, 245, 249, 0.8);
+  --glass-bg: linear-gradient(140deg, rgba(255, 255, 255, 0.92), rgba(219, 234, 254, 0.55));
   --shadow-lg: 0 26px 64px rgba(15, 23, 42, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.95);
   --shadow-sm: 0 10px 28px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 
-/* Deep Obsidian Carbon Canvas with Brushed Silver Radial Sheen */
+/* Deep Matte Black-Grey Canvas with Subtle Cobalt Blue Atmosphere */
 body {
   background:
-    radial-gradient(ellipse 90% 55% at 50% -15%, rgba(226, 232, 240, 0.12), transparent 65%),
-    radial-gradient(ellipse 55% 40% at 85% 32%, rgba(148, 163, 184, 0.09), transparent 60%),
-    radial-gradient(ellipse 60% 45% at 15% 75%, rgba(113, 113, 122, 0.08), transparent 65%),
-    linear-gradient(180deg, #0b0d11 0%, #050608 48%, #020203 100%);
+    radial-gradient(ellipse 85% 50% at 50% -15%, rgba(59, 130, 246, 0.16), transparent 65%),
+    radial-gradient(ellipse 55% 40% at 88% 30%, rgba(100, 116, 139, 0.12), transparent 62%),
+    radial-gradient(ellipse 60% 45% at 12% 76%, rgba(37, 99, 235, 0.1), transparent 65%),
+    linear-gradient(180deg, #0c1018 0%, #06080d 50%, #030407 100%);
   background-attachment: fixed;
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   -webkit-font-smoothing: antialiased;
@@ -2949,17 +2950,17 @@ body {
 
 [data-theme="light"] body {
   background:
-    radial-gradient(ellipse 90% 55% at 50% -10%, rgba(255, 255, 255, 0.96), transparent 65%),
-    linear-gradient(180deg, #f8fafc 0%, #e5e7eb 100%);
+    radial-gradient(ellipse 85% 50% at 50% -10%, rgba(191, 219, 254, 0.45), transparent 65%),
+    linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
   background-attachment: fixed;
 }
 
-/* Subtle Architectural Grid + Ambient Silver Glows */
+/* Subtle Architectural Grid + Ambient Blue-Grey Mist */
 .bg-grid {
   background-image:
-    radial-gradient(ellipse 75% 45% at 50% -8%, rgba(255, 255, 255, 0.08), transparent 70%),
-    linear-gradient(to right, rgba(255, 255, 255, 0.032) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.032) 1px, transparent 1px);
+    radial-gradient(ellipse 75% 45% at 50% -8%, rgba(96, 165, 250, 0.1), transparent 70%),
+    linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
   background-size: 100% 100%, 72px 72px, 72px 72px;
 }
 
@@ -2970,42 +2971,38 @@ body {
 }
 
 .bg-glow-1 {
-  background: radial-gradient(circle, rgba(226, 232, 240, 0.24) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.24) 0%, transparent 70%);
 }
 .bg-glow-2 {
-  background: radial-gradient(circle, rgba(148, 163, 184, 0.17) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(100, 116, 139, 0.18) 0%, transparent 70%);
 }
 .bg-glow-3 {
-  background: radial-gradient(circle, rgba(241, 245, 249, 0.15) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.16) 0%, transparent 70%);
 }
 
-/* Scroll Progress — Liquid Silver Chrome Bar */
+/* Scroll Progress — Electric Blue Gradient Bar */
 .scroll-progress {
   height: 2.5px;
-  background: var(--silver-grad);
-  box-shadow: 0 0 12px rgba(241, 245, 249, 0.45);
+  background: var(--blue-grad);
+  box-shadow: 0 0 14px rgba(59, 130, 246, 0.55);
 }
 
-/* Frosted Glass Navigation Bar */
+/* Frosted Grey-Black Glass Navbar */
 .site-header {
   background: var(--header-bg);
   backdrop-filter: blur(22px) saturate(160%);
   -webkit-backdrop-filter: blur(22px) saturate(160%);
   border-bottom: 1px solid var(--border);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), inset 0 -1px 0 rgba(255, 255, 255, 0.06);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.42), inset 0 -1px 0 rgba(148, 163, 184, 0.08);
 }
 
 .brand-mark {
-  background: var(--silver-btn-grad);
-  color: #090a0d !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 6px 18px rgba(0, 0, 0, 0.45);
+  background: var(--blue-btn-grad);
+  color: #ffffff !important;
+  box-shadow: inset 0 1px 0 rgba(191, 219, 254, 0.5), 0 6px 20px rgba(37, 99, 235, 0.38);
 }
 
-[data-theme="light"] .brand-mark {
-  color: #f8fafc !important;
-}
-
-/* Executive Headings with Metallic Silver Gradient */
+/* Executive Headings with Grey-to-Blue Gradient */
 .hero-tagline,
 .section-title {
   font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif !important;
@@ -3014,39 +3011,32 @@ body {
 }
 
 .hero-tagline {
-  background: linear-gradient(180deg, #ffffff 0%, #e4e4e7 55%, #9ca3af 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 62%, #64748b 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 [data-theme="light"] .hero-tagline {
-  background: linear-gradient(180deg, #09090b 0%, #27272a 60%, #52525b 100%);
+  background: linear-gradient(180deg, #0b0f17 0%, #334155 68%, #475569 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .hero-tagline .circled-word {
-  background: linear-gradient(135deg, #ffffff 0%, #d4d4d8 60%, #94a3b8 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-[data-theme="light"] .hero-tagline .circled-word {
-  background: linear-gradient(135deg, #09090b 0%, #3f3f46 100%);
+  background: var(--blue-grad);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .hero-tagline .word-oval {
-  color: rgba(226, 232, 240, 0.65);
+  color: rgba(96, 165, 250, 0.72);
 }
 
 [data-theme="light"] .hero-tagline .word-oval {
-  color: rgba(24, 24, 27, 0.45);
+  color: rgba(37, 99, 235, 0.65);
 }
 
 .hero-kicker,
@@ -3062,28 +3052,35 @@ body {
 }
 
 .text-violet {
-  background: var(--silver-grad);
+  background: var(--blue-grad);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-/* Silver Metallic Avatar Rings */
+.role-prefix,
+.role-text,
+.section-kicker,
+.timeline-org {
+  color: var(--accent) !important;
+}
+
+/* Blue & Slate Metallic Avatar Rings */
 .hero-avatar-core {
-  background: linear-gradient(145deg, #ffffff 0%, #a1a1aa 45%, #27272a 80%, #e4e4e7 100%) !important;
-  box-shadow: 0 0 48px rgba(226, 232, 240, 0.22), 0 18px 40px rgba(0, 0, 0, 0.68) !important;
+  background: linear-gradient(145deg, #93c5fd 0%, #3b82f6 40%, #1e293b 78%, #60a5fa 100%) !important;
+  box-shadow: 0 0 48px rgba(59, 130, 246, 0.34), 0 18px 40px rgba(0, 0, 0, 0.68) !important;
 }
 
 .hero-avatar-glow {
-  background: radial-gradient(circle, rgba(226, 232, 240, 0.26) 0%, rgba(148, 163, 184, 0.08) 45%, transparent 72%) !important;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.32) 0%, rgba(100, 116, 139, 0.1) 48%, transparent 72%) !important;
 }
 
 .avatar-ring {
-  background: linear-gradient(135deg, #ffffff 0%, #94a3b8 55%, #e2e8f0 100%) !important;
-  box-shadow: 0 0 22px rgba(226, 232, 240, 0.22) !important;
+  background: linear-gradient(135deg, #93c5fd 0%, #3b82f6 52%, #334155 100%) !important;
+  box-shadow: 0 0 22px rgba(59, 130, 246, 0.32) !important;
 }
 
-/* True Frosted Glass Finish on Cards, Panels & Controls */
+/* Frosted Grey-Black Glass Cards, Panels & Controls */
 .status-pill,
 .id-card,
 .pillar-card,
@@ -3129,177 +3126,220 @@ body {
 .btn-secondary:hover,
 .mini-action:hover {
   border-color: var(--border-strong) !important;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55), 0 0 24px rgba(59, 130, 246, 0.14);
 }
 
-/* Metallic Silver Primary Buttons & Active Pills */
+[data-theme="light"] .id-card:hover,
+[data-theme="light"] .pillar-card:hover,
+[data-theme="light"] .timeline-card:hover,
+[data-theme="light"] .project-visual-frame:hover,
+[data-theme="light"] .skill-item:hover {
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.12), 0 0 18px rgba(37, 99, 235, 0.1);
+}
+
+/* Blue Gradient Primary Buttons & Active Pills */
 .btn-primary,
 .tab-btn.active,
 .filter-btn.active,
 .chatbot-fab {
-  background: var(--silver-btn-grad) !important;
-  color: #090a0d !important;
-  border: 1px solid rgba(255, 255, 255, 0.65) !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92), 0 10px 28px rgba(0, 0, 0, 0.54) !important;
-  font-weight: 700;
-}
-
-[data-theme="light"] .btn-primary,
-[data-theme="light"] .tab-btn.active,
-[data-theme="light"] .filter-btn.active,
-[data-theme="light"] .chatbot-fab {
-  color: #f8fafc !important;
-  border-color: rgba(24, 24, 27, 0.8) !important;
+  background: var(--blue-btn-grad) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(147, 197, 253, 0.45) !important;
+  box-shadow: inset 0 1px 0 rgba(191, 219, 254, 0.45), 0 10px 28px rgba(37, 99, 235, 0.34) !important;
+  font-weight: 600;
 }
 
 .btn-primary:hover,
 .chatbot-fab:hover {
-  filter: brightness(1.06);
+  filter: brightness(1.08);
+  box-shadow: inset 0 1px 0 rgba(191, 219, 254, 0.6), 0 14px 34px rgba(37, 99, 235, 0.44) !important;
 }
 
-/* Keep Chatbot User Bubble & Avatar High Contrast */
+/* Chatbot Messages & Avatar */
 .chat-msg.user {
-  background: var(--silver-btn-grad) !important;
-  color: #090a0d !important;
-  font-weight: 600;
-}
-
-[data-theme="light"] .chat-msg.user {
-  color: #f8fafc !important;
+  background: var(--blue-btn-grad) !important;
+  color: #ffffff !important;
+  font-weight: 500;
 }
 
 .bot-avatar {
-  background: var(--silver-btn-grad) !important;
-  color: #090a0d !important;
+  background: var(--blue-btn-grad) !important;
+  color: #ffffff !important;
 }
 
-[data-theme="light"] .bot-avatar {
-  color: #f8fafc !important;
+.chat-jump-btn {
+  border-color: rgba(96, 165, 250, 0.5) !important;
+  background: rgba(59, 130, 246, 0.14) !important;
+  color: var(--accent) !important;
 }
 
 /* Specular Sheen Inside 3D Profile Card */
 .id-card-shine {
-  background: radial-gradient(340px circle at var(--mx, 50%) var(--my, 30%), rgba(255, 255, 255, 0.16), transparent 60%) !important;
+  background: radial-gradient(340px circle at var(--mx, 50%) var(--my, 30%), rgba(96, 165, 250, 0.18), transparent 60%) !important;
 }
 
 .id-card-code {
-  background: rgba(0, 0, 0, 0.48) !important;
-  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  background: rgba(3, 6, 12, 0.62) !important;
+  border: 1px solid rgba(148, 163, 184, 0.14) !important;
 }
 
 [data-theme="light"] .id-card-code {
   background: rgba(15, 23, 42, 0.05) !important;
-  border-color: rgba(15, 23, 42, 0.1) !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
 }
 
-.c-key { color: #f4f4f5 !important; font-weight: 600; }
-.c-str { color: #94a3b8 !important; }
-[data-theme="light"] .c-key { color: #090a0d !important; }
-[data-theme="light"] .c-str { color: #475569 !important; }
+.c-key { color: #93c5fd !important; font-weight: 600; }
+.c-str { color: #cbd5e1 !important; }
+[data-theme="light"] .c-key { color: #1d4ed8 !important; }
+[data-theme="light"] .c-str { color: #334155 !important; }
 
-/* Metallic Silver Skill Bars & Constellation Core */
+/* Slate-to-Blue Skill Bars & Constellation Core */
+.skill-bar {
+  background: rgba(148, 163, 184, 0.14) !important;
+}
+
 .skill-bar-fill {
-  background: linear-gradient(90deg, #52525b 0%, #cbd5e1 55%, #ffffff 100%) !important;
-  box-shadow: 0 0 12px rgba(241, 245, 249, 0.35);
+  background: linear-gradient(90deg, #475569 0%, #3b82f6 58%, #93c5fd 100%) !important;
+  box-shadow: 0 0 12px rgba(59, 130, 246, 0.45);
 }
 
 [data-theme="light"] .skill-bar-fill {
-  background: linear-gradient(90deg, #71717a 0%, #27272a 70%, #09090b 100%) !important;
+  background: linear-gradient(90deg, #334155 0%, #2563eb 65%, #1d4ed8 100%) !important;
 }
 
 .orbit-core {
-  background: linear-gradient(145deg, #27272a 0%, #09090b 100%) !important;
-  border: 1px solid rgba(255, 255, 255, 0.34) !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 0 54px rgba(226, 232, 240, 0.22) !important;
+  background: linear-gradient(145deg, #1e293b 0%, #090d16 100%) !important;
+  border: 1px solid rgba(96, 165, 250, 0.45) !important;
+  box-shadow: inset 0 1px 0 rgba(191, 219, 254, 0.3), 0 0 56px rgba(59, 130, 246, 0.28) !important;
 }
 
 .orbit-core span {
-  background: var(--silver-grad);
+  background: var(--grey-blue-text);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .orbit-glow {
-  background: radial-gradient(circle, rgba(226, 232, 240, 0.22) 0%, transparent 70%) !important;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.28) 0%, transparent 70%) !important;
 }
 
 .orbit-ring {
-  border-color: rgba(226, 232, 240, 0.16) !important;
+  border-color: rgba(148, 163, 184, 0.2) !important;
 }
 
 .constellation-lines path {
-  stroke: rgba(226, 232, 240, 0.22) !important;
+  stroke: rgba(96, 165, 250, 0.28) !important;
 }
 
 .orbit-dot {
-  background: #e2e8f0 !important;
-  box-shadow: 0 0 10px rgba(255, 255, 255, 0.7) !important;
+  background: #60a5fa !important;
+  box-shadow: 0 0 10px rgba(96, 165, 250, 0.85) !important;
 }
 
-/* Monochrome Silver Badges & Tags */
+.constellation-orb.active,
+.skill-item.active {
+  border-color: #60a5fa !important;
+  background: rgba(59, 130, 246, 0.16) !important;
+}
+
+/* Badges, Tags, Contact Icons & Pillar Icons */
 .mono-tag,
 .project-badge {
-  background: rgba(255, 255, 255, 0.08) !important;
-  border: 1px solid rgba(255, 255, 255, 0.18) !important;
-  color: #f4f4f5 !important;
+  background: rgba(59, 130, 246, 0.13) !important;
+  border: 1px solid rgba(96, 165, 250, 0.28) !important;
+  color: #93c5fd !important;
 }
 
 [data-theme="light"] .mono-tag,
 [data-theme="light"] .project-badge {
-  background: rgba(15, 23, 42, 0.06) !important;
-  border-color: rgba(15, 23, 42, 0.14) !important;
-  color: #18181b !important;
+  background: rgba(37, 99, 235, 0.08) !important;
+  border-color: rgba(37, 99, 235, 0.24) !important;
+  color: #1d4ed8 !important;
 }
 
+.pillar-icon,
+.contact-icon {
+  background: rgba(59, 130, 246, 0.14) !important;
+  border: 1px solid rgba(96, 165, 250, 0.22);
+  color: #60a5fa !important;
+}
+
+[data-theme="light"] .pillar-icon,
+[data-theme="light"] .contact-icon {
+  color: #2563eb !important;
+}
+
+.tag {
+  background: rgba(148, 163, 184, 0.08) !important;
+  border: 1px solid rgba(148, 163, 184, 0.16) !important;
+  color: #cbd5e1 !important;
+}
+
+[data-theme="light"] .tag {
+  background: rgba(15, 23, 42, 0.05) !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+  color: #334155 !important;
+}
+
+/* Timeline */
 .timeline::before {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.65), rgba(148, 163, 184, 0.15)) !important;
+  background: linear-gradient(180deg, #3b82f6 0%, rgba(100, 116, 139, 0.22) 100%) !important;
 }
 
 .timeline-card::before {
-  background: #090a0d !important;
-  border-color: #e2e8f0 !important;
-  box-shadow: 0 0 0 4px rgba(226, 232, 240, 0.14) !important;
+  background: #06080d !important;
+  border-color: #60a5fa !important;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.2) !important;
 }
 
 [data-theme="light"] .timeline-card::before {
   background: #ffffff !important;
-  border-color: #18181b !important;
-  box-shadow: 0 0 0 4px rgba(24, 24, 27, 0.1) !important;
+  border-color: #2563eb !important;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.14) !important;
 }
 
-/* Project Mockup Inner Glass Window */
+/* Project Mockup Inner Dark-Grey Glass Window */
 .mockup-window {
-  background: linear-gradient(160deg, rgba(18, 20, 25, 0.92), rgba(7, 8, 10, 0.96)) !important;
-  border: 1px solid rgba(255, 255, 255, 0.14) !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 24px 50px rgba(0, 0, 0, 0.65) !important;
+  background: linear-gradient(160deg, rgba(16, 22, 34, 0.94), rgba(6, 9, 15, 0.97)) !important;
+  border: 1px solid rgba(148, 163, 184, 0.18) !important;
+  box-shadow: inset 0 1px 0 rgba(203, 213, 225, 0.14), 0 24px 50px rgba(0, 0, 0, 0.68) !important;
 }
 
 .mockup-bar {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.09) !important;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12) !important;
 }
 
 .project-visual-glow {
-  background: radial-gradient(circle, rgba(226, 232, 240, 0.16) 0%, transparent 70%) !important;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.22) 0%, transparent 70%) !important;
 }
 
 .project-open-btn {
-  background: rgba(255, 255, 255, 0.08) !important;
-  border: 1px solid rgba(255, 255, 255, 0.22) !important;
-  color: #f8fafc !important;
+  background: rgba(59, 130, 246, 0.14) !important;
+  border: 1px solid rgba(96, 165, 250, 0.34) !important;
+  color: #e2e8f0 !important;
 }
 
 .project-open-btn:hover {
-  background: var(--silver-btn-grad) !important;
-  color: #090a0d !important;
+  background: var(--blue-btn-grad) !important;
+  color: #ffffff !important;
 }
 
 [data-theme="light"] .project-open-btn {
-  background: rgba(15, 23, 42, 0.06) !important;
-  border-color: rgba(15, 23, 42, 0.16) !important;
-  color: #090a0d !important;
+  background: rgba(37, 99, 235, 0.08) !important;
+  border-color: rgba(37, 99, 235, 0.26) !important;
+  color: #1d4ed8 !important;
 }
 
-/* Ensure Resume Preview stays crisp white/black for PDF printing */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus,
+.chatbot-input-bar input:focus {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.18) !important;
+}
+
+/* Crisp Print Resume Sheet */
 .resume-sheet {
   background: #ffffff !important;
   color: #0f172a !important;
@@ -3307,12 +3347,12 @@ body {
 
 .rs-head h1,
 .rs-item-top {
-  color: #090a0d !important;
+  color: #0b0f17 !important;
 }
 
 .rs-subtitle,
 .rs-section h2 {
-  color: #334155 !important;
+  color: #1d4ed8 !important;
 }
 
 @media print {
