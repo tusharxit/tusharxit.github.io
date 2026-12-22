@@ -63,13 +63,13 @@
     const theme = saved === "light" || saved === "dark" ? saved : "dark";
     document.documentElement.setAttribute("data-theme", theme);
     const metaTheme = $('meta[name="theme-color"]');
-    if (metaTheme) metaTheme.setAttribute("content", theme === "light" ? "#f6f4fb" : "#11071f");
+    if (metaTheme) metaTheme.setAttribute("content", theme === "light" ? "#eef0f4" : "#07080a");
 
     $("#themeToggle")?.addEventListener("click", () => {
       const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
       document.documentElement.setAttribute("data-theme", next);
       localStorage.setItem("tp-theme", next);
-      if (metaTheme) metaTheme.setAttribute("content", next === "light" ? "#f6f4fb" : "#11071f");
+      if (metaTheme) metaTheme.setAttribute("content", next === "light" ? "#eef0f4" : "#07080a");
     });
   }
 
