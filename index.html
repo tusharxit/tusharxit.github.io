@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tushar Popli — Backend Developer Portfolio</title>
+  <meta name="description" content="Backend Developer portfolio of Tushar Popli — Node.js, PHP, MySQL, PostgreSQL, REST APIs, AWS, and DevOps. Featuring Viblo.ai (100,000+ creators), BuzzAgentsAI, and GramGenie.">
+  <meta property="og:title" content="Tushar Popli — Backend Developer Portfolio">
+  <meta property="og:description" content="Backend Developer building scalable APIs, AI automation pipelines, and cloud infrastructure. Top project: Viblo.ai (100,000+ creators).">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#11071f">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&family=Preahvihear&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-3" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#top" class="brand" aria-label="Tushar Popli Home">
+        <span class="brand-mark" id="brandMark">TP</span>
+        <span class="brand-name" id="brandName">Tushar Popli</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch color theme" title="Toggle Dark/Light Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button type="button" class="btn btn-sm btn-outline nav-resume-btn" id="openResumeBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          <span>Resume</span>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button type="button" class="btn btn-primary btn-block" id="mobileResumeBtn">View / Print Resume</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-content reveal">
+        <div class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span id="heroExperienceBadge">2 Years Experience</span>
+          <span class="pill-sep" aria-hidden="true">·</span>
+          <span id="heroAvailability">Open to opportunities</span>
+        </div>
+
+        <!-- Figma-inspired Avatar Spotlight & Curved Arrow -->
+        <div class="hero-spotlight">
+          <div class="hero-avatar-orb" id="heroAvatarOrb" aria-hidden="true">
+            <div class="hero-avatar-glow"></div>
+            <div class="hero-avatar-core" id="heroAvatarVisual">
+              <span>TP</span>
+            </div>
+          </div>
+
+          <div class="hero-spotlight-copy">
+            <div class="hero-hello-row">
+              <svg class="hero-arrow-svg" viewBox="0 0 92 48" fill="none" aria-hidden="true">
+                <path d="M84 8C54 6 24 14 8 40" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+                <path d="M8 29L7 41L19 37" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <p class="hero-hello">
+                <span id="heroGreeting">Hi, I'm</span>
+                <strong id="heroName">Tushar Popli</strong>
+              </p>
+            </div>
+            <p class="hero-kicker">A Backend Developer who</p>
+            <h1 class="hero-tagline">
+              Builds APIs built to<br>
+              actually <span class="circled-word">scale<svg class="word-oval" viewBox="0 0 188 58" fill="none" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="94" cy="29" rx="90" ry="24" transform="rotate(-3 94 29)" stroke="currentColor" stroke-width="2.2"/></svg></span>...
+            </h1>
+            <p class="hero-tagline-note">Clean server-side logic, resilient databases, and production systems that serve real users.</p>
+          </div>
+        </div>
+
+        <div class="role-line" aria-live="polite">
+          <span class="role-prefix">I'm a</span>
+          <span id="roleTypewriter" class="role-text">Backend Developer</span>
+          <span class="cursor" aria-hidden="true">|</span>
+        </div>
+
+        <p class="hero-summary" id="heroSummary"></p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>Explore Projects</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <button type="button" class="btn btn-secondary" id="heroChatbotBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span>Ask Portfolio Bot</span>
+          </button>
+          <button type="button" class="btn btn-ghost" id="shareBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+            <span>Share Link</span>
+          </button>
+        </div>
+
+        <div class="hero-stats" id="heroStats"></div>
+      </div>
+
+      <!-- Interactive 3D Digital ID Card -->
+      <div class="hero-visual reveal">
+        <div class="id-card" id="idCard" tabindex="0" aria-label="Interactive Digital Profile Card">
+          <div class="id-card-shine" aria-hidden="true"></div>
+          <div class="id-card-top">
+            <span class="mono-tag">PROFILE.JSON</span>
+            <span class="card-status"><span class="pulse-dot"></span> Active</span>
+          </div>
+          <div class="id-card-identity">
+            <div class="avatar-ring" id="cardAvatar">
+              <span>TP</span>
+            </div>
+            <div>
+              <h2 class="card-name" id="cardName">Tushar Popli</h2>
+              <p class="card-sub" id="cardLocation">East Baldev Park, Delhi</p>
+            </div>
+          </div>
+          <div class="id-card-code" aria-label="Profile summary">
+            <div class="code-line"><span class="c-key">"role"</span>: <span class="c-str">"Backend Developer"</span>,</div>
+            <div class="code-line"><span class="c-key">"company"</span>: <span class="c-str">"Vega6 Webware"</span>,</div>
+            <div class="code-line"><span class="c-key">"top_project"</span>: <span class="c-str">"viblo.ai (100K+)"</span>,</div>
+            <div class="code-line"><span class="c-key">"stack"</span>: [<span class="c-str">"Node.js"</span>, <span class="c-str">"PHP"</span>, <span class="c-str">"MySQL"</span>]</div>
+          </div>
+          <div class="id-card-actions">
+            <a href="https://github.com/tusharxit" class="mini-action" id="cardGithub" target="_blank" rel="noopener noreferrer" title="View GitHub profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="#contact" class="mini-action" id="cardLinkedin" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <button type="button" class="mini-action mini-action-accent" id="cardResumeBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>PDF CV</span>
+            </button>
+          </div>
+          <p class="tilt-hint">Move cursor over card</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section container" id="about">
+      <div class="section-head reveal">
+        <span class="section-kicker">01 · About Me</span>
+        <h2 class="section-title">Engineering backends that power real products.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-copy reveal" id="aboutCopy"></div>
+        <div class="pillars-grid reveal" id="pillarsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section class="section container" id="experience">
+      <div class="section-head reveal">
+        <span class="section-kicker">02 · Journey</span>
+        <h2 class="section-title">Experience, DevOps &amp; Education</h2>
+        <p class="section-subtitle">Production backend engineering, cloud infrastructure automation, and computer applications.</p>
+      </div>
+
+      <div class="journey-tabs reveal" role="tablist" aria-label="Journey sections">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-journey-tab="work">
+          Work Experience
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-journey-tab="devops">
+          Infra &amp; DevOps
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-journey-tab="education">
+          Education
+        </button>
+      </div>
+
+      <div class="timeline reveal" id="timelineWork" role="tabpanel"></div>
+      <div class="timeline reveal" id="timelineDevops" role="tabpanel" hidden></div>
+      <div class="timeline reveal" id="timelineEducation" role="tabpanel" hidden></div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section container" id="projects">
+      <div class="section-head reveal">
+        <span class="section-kicker">03 · Selected Work</span>
+        <h2 class="section-title">Interactive Project Showcase</h2>
+        <p class="section-subtitle">Filter by domain or click any project to inspect its workflow, architecture, and details.</p>
+      </div>
+
+      <div class="filter-bar reveal" id="projectFilters" role="tablist" aria-label="Filter projects by category"></div>
+      <div class="projects-grid reveal" id="projectsGrid"></div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section container" id="skills">
+      <div class="section-head section-head-center reveal">
+        <span class="section-kicker">04 · Toolkit</span>
+        <h2 class="section-title">I'm eager to join a <span class="text-violet">cross-functional</span> team</h2>
+        <p class="section-subtitle">Click any skill orb or progress bar below to highlight the projects where I applied it.</p>
+      </div>
+
+      <!-- Figma-inspired Glowing Orbital Skills Constellation -->
+      <div class="skills-constellation reveal" id="skillsConstellation" aria-label="Interactive skill icons and orbital hub"></div>
+
+      <div class="skills-controls reveal">
+        <div class="filter-bar" id="skillTabs" role="tablist" aria-label="Skill categories"></div>
+        <div class="active-skill-hint" id="activeSkillHint" aria-live="polite" hidden></div>
+      </div>
+
+      <div class="skills-grid reveal" id="skillsGrid"></div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section container" id="contact">
+      <div class="section-head reveal">
+        <span class="section-kicker">05 · Get in Touch</span>
+        <h2 class="section-title">Let's build something reliable.</h2>
+        <p class="section-subtitle">Reach out for Backend Developer roles, API &amp; automation systems, or collaboration.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <div class="contact-row">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-meta">
+                <span class="meta-label">Email</span>
+                <a id="contactEmailLink" href="mailto:tusharpopli.it@gmail.com">tusharpopli.it@gmail.com</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy-target="email">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-meta">
+                <span class="meta-label">Phone</span>
+                <a id="contactPhoneLink" href="tel:+918447257393">+91 84472 57393</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy-target="phone">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                </svg>
+              </div>
+              <div class="contact-meta">
+                <span class="meta-label">GitHub</span>
+                <a id="contactGithubLink" href="https://github.com/tusharxit" target="_blank" rel="noopener noreferrer">github.com/tusharxit</a>
+              </div>
+              <a class="copy-btn" id="contactGithubOpen" href="https://github.com/tusharxit" target="_blank" rel="noopener noreferrer">Visit</a>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </div>
+              <div class="contact-meta">
+                <span class="meta-label">LinkedIn</span>
+                <a id="contactLinkedinLink" href="https://www.linkedin.com/in/tusharpopli/" target="_blank" rel="noopener noreferrer">linkedin.com/in/tusharpopli</a>
+              </div>
+              <a class="copy-btn" id="contactLinkedinOpen" href="https://www.linkedin.com/in/tusharpopli/" target="_blank" rel="noopener noreferrer">Visit</a>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-meta">
+                <span class="meta-label">Location</span>
+                <span id="contactLocation">East Baldev Park, Delhi</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="share-banner">
+            <div>
+              <strong>Handing this portfolio to someone?</strong>
+              <p>Copy a clean share link or generate a print-ready PDF resume in one click.</p>
+            </div>
+            <div class="share-banner-actions">
+              <button type="button" class="btn btn-sm btn-secondary" id="bannerShareBtn">Copy Link</button>
+              <button type="button" class="btn btn-sm btn-primary" id="bannerResumeBtn">Print PDF CV</button>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <h3>Send a Quick Message</h3>
+          <p class="form-note">Opens your email app with everything pre-filled — works everywhere, zero servers required.</p>
+          <div class="form-group">
+            <label for="senderName">Your Name</label>
+            <input type="text" id="senderName" name="name" placeholder="e.g. Priya Sharma" required>
+          </div>
+          <div class="form-group">
+            <label for="senderEmail">Your Email</label>
+            <input type="email" id="senderEmail" name="email" placeholder="you@company.com" required>
+          </div>
+          <div class="form-group">
+            <label for="senderTopic">Topic</label>
+            <select id="senderTopic" name="topic">
+              <option value="Job Opportunity">Job Opportunity</option>
+              <option value="Freelance / Project">Freelance / Project</option>
+              <option value="Networking / Intro">Networking / Intro</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" name="message" rows="4" placeholder="Hi Tushar, I checked out your portfolio and wanted to connect about..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+            <span>Compose Email</span>
+          </button>
+          <p class="form-feedback" id="formFeedback" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footerYear"></span> <span id="footerName">Tushar Popli</span> · Built as a fast, zero-dependency static portfolio.</p>
+      <div class="footer-links">
+        <a href="#top">Back to top ↑</a>
+        <button type="button" class="link-btn" id="footerResumeBtn">Print Resume</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="mono-tag" id="projectModalOrg"></span>
+          <h2 id="projectModalTitle"></h2>
+        </div>
+        <button type="button" class="icon-btn" id="closeProjectModal" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="projectModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Printable Resume Preview Modal -->
+  <div class="modal-backdrop" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle" hidden>
+    <div class="modal-panel modal-panel-wide">
+      <div class="modal-header no-print">
+        <div>
+          <span class="mono-tag">PRINT-READY CV</span>
+          <h2 id="resumeModalTitle">Resume Preview</h2>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="btn btn-sm btn-primary" id="printResumeBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span>Print / Save PDF</span>
+          </button>
+          <button type="button" class="icon-btn" id="closeResumeModal" aria-label="Close resume preview">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="resume-sheet" id="resumeSheet"></div>
+    </div>
+  </div>
+
+  <!-- Floating Backend Assistant Chatbot Widget -->
+  <div class="chatbot-launcher-wrap no-print">
+    <button type="button" class="chatbot-fab" id="chatbotFab" aria-label="Open interactive portfolio assistant" aria-expanded="false" aria-controls="chatbotPanel">
+      <span class="fab-icon-chat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          <path d="M8 10h.01M12 10h.01M16 10h.01"></path>
+        </svg>
+      </span>
+      <span class="fab-label">Ask Bot</span>
+    </button>
+
+    <aside class="chatbot-panel" id="chatbotPanel" aria-label="Portfolio Interactive Assistant" hidden>
+      <div class="chatbot-header">
+        <div class="chatbot-title-group">
+          <div class="bot-avatar" aria-hidden="true">API</div>
+          <div>
+            <strong>TusharBot · Assistant</strong>
+            <span class="bot-sub">JSON intent router · Ask anything</span>
+          </div>
+        </div>
+        <div class="chatbot-header-actions">
+          <button type="button" class="json-toggle-btn" id="jsonToggleBtn" title="Toggle JSON API response view" aria-pressed="false">{ }</button>
+          <button type="button" class="icon-btn icon-btn-sm" id="closeChatbot" aria-label="Close chatbot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="chatbot-messages" id="chatbotMessages" role="log" aria-live="polite"></div>
+
+      <div class="chatbot-chips" id="chatbotChips">
+        <button type="button" class="chip-btn" data-prompt="Tell me about Viblo.ai">Viblo.ai</button>
+        <button type="button" class="chip-btn" data-prompt="Show me his projects">Projects</button>
+        <button type="button" class="chip-btn" data-prompt="What experience does he have?">Experience</button>
+        <button type="button" class="chip-btn" data-prompt="Tell me about Tushar's skills">Skills</button>
+        <button type="button" class="chip-btn" data-prompt="Cloud and DevOps experience">DevOps</button>
+        <button type="button" class="chip-btn" data-prompt="How can I contact Tushar?">Contact</button>
+      </div>
+
+      <form class="chatbot-input-bar" id="chatbotForm">
+        <input type="text" id="chatbotInput" placeholder="Ask about APIs, Viblo.ai, projects..." autocomplete="off" aria-label="Ask portfolio bot a question">
+        <button type="submit" class="btn btn-sm btn-primary" aria-label="Send message">Send</button>
+      </form>
+    </aside>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
